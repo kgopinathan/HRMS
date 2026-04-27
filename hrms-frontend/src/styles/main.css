@@ -1,0 +1,267 @@
+/* GLOBAL */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    margin: 0;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* HEADINGS */
+h2, h3 {
+    color: #333;
+}
+
+/* CARD */
+.card {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* INPUTS */
+input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+/* BUTTONS */
+button {
+    padding: 10px 15px;
+    margin: 5px 5px 5px 0;
+    border: none;
+    border-radius: 6px;
+    background: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+/* DELETE BUTTON */
+.delete-btn {
+    background: #dc3545;
+}
+
+.delete-btn:hover {
+    background: #a71d2a;
+}
+
+/* REMOVE BUTTON */
+.remove-btn {
+    background: #ffc107;
+    color: black;
+}
+
+.remove-btn:hover {
+    background: #d39e00;
+}
+
+/* LINK BUTTON */
+.link-btn {
+    display: inline-block;
+    margin-top: 5px;
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.link-btn:hover {
+    text-decoration: underline;
+}
+
+/* LOGOUT BUTTON */
+.logout-btn {
+    float: right;
+    background: #343a40;
+}
+
+.logout-btn:hover {
+    background: #1d2124;
+}
+
+/* PROFILE BOX */
+.profile {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* CHECKBOX */
+label {
+    display: block;
+    margin: 5px 0;
+}
+
+.switch-text {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.register-link {
+    margin-left: 8px;
+    color: #007bff;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.register-link:hover {
+    text-decoration: underline;
+}
+
+/*  NEW — GOOGLE MEET CARD (HR side) */
+.google-meet-card {
+    border-left: 4px solid #1a73e8;
+    background: #f0f7ff;
+}
+
+.google-meet-card h3 {
+    color: #1a73e8;
+    margin-top: 0;
+}
+
+/* NEW — FIELD LABEL */
+.field-label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    color: #555;
+    margin: 8px 0 2px 0;
+}
+
+/*  NEW — SCHEDULE BUTTON */
+.meet-btn {
+    background: #1a73e8;
+    color: white;
+    padding: 12px 20px;
+    font-size: 15px;
+    margin-top: 10px;
+    width: 100%;
+    border-radius: 6px;
+}
+
+.meet-btn:hover {
+    background: #1558b0;
+}
+
+.meet-btn:disabled {
+    background: #93b9f5;
+    cursor: not-allowed;
+}
+
+/*  NEW — SUCCESS BOX after scheduling */
+.meet-success {
+    margin-top: 15px;
+    padding: 15px;
+    background: #e6f4ea;
+    border-radius: 8px;
+    border-left: 4px solid #34a853;
+}
+
+.meet-success p {
+    margin: 5px 0;
+}
+
+.meet-link {
+    display: inline-block;
+    margin-top: 10px;
+    background: #1a73e8;
+    color: white !important;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none !important;
+    font-weight: bold;
+}
+
+.meet-link:hover {
+    background: #1558b0;
+    text-decoration: none !important;
+}
+
+.meet-note {
+    font-size: 13px;
+    color: #555;
+    margin-top: 8px;
+}
+
+/* ✅ NEW — ERROR TEXT */
+.error-text {
+    color: #dc3545;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+/* ✅ NEW — EMPLOYEE GOOGLE MEET CARD */
+.google-meet-employee-card {
+    border-left: 4px solid #1a73e8;
+    background: #f8fbff;
+}
+
+.meet-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.meet-badge {
+    background: #1a73e8;
+    color: white;
+    font-size: 11px;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+.meet-desc {
+    color: #555;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+.meet-times {
+    margin: 8px 0;
+}
+
+.meet-times p {
+    margin: 4px 0;
+    font-size: 14px;
+}
+
+.no-link {
+    color: #999;
+    font-size: 13px;
+}
+
+/* AUTH */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f4f6f8;
+}
+
+.auth-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+    width: 380px;
+}
